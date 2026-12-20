@@ -1,1 +1,1 @@
-** 🦀 Rust edition **
+## 🦀 Rust edition
